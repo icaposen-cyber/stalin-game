@@ -21,6 +21,22 @@
   </head>
   <body class="bg-[#121316] text-[#F1EFEA] antialiased selection:bg-[#C82829] selection:text-white">
     <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        var root = document.getElementById('root');
+        if (root) {
+          root.innerHTML =
+            '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#121316;color:#F1EFEA;font-family:system-ui,-apple-system,sans-serif;text-align:center;">' +
+            '<div style="max-width:440px;background:#1A1C21;border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:28px;">' +
+            '<div style="color:#D4A338;font-size:12px;letter-spacing:0.08em;margin-bottom:8px;">MOSCOW · 1949</div>' +
+            '<h1 style="font-size:24px;margin:0 0 12px;">Kremlin Command</h1>' +
+            '<p style="color:#C4C1B8;font-size:14px;line-height:1.5;margin:0 0 18px;">Opening the standalone offline game. Make sure you extracted the ZIP folder first if it does not open automatically.</p>' +
+            '<a href="./play.html" style="display:inline-block;padding:12px 22px;background:#C82829;color:#fff;text-decoration:none;font-weight:600;border-radius:6px;font-size:14px;">Launch Game (play.html)</a>' +
+            '</div></div>';
+        }
+        window.location.replace('./play.html');
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

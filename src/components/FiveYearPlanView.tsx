@@ -31,7 +31,7 @@ export const FiveYearPlanView: React.FC<FiveYearPlanViewProps> = ({
         <div className="relative h-64 bg-[#121316] overflow-hidden">
           {!posterFailed ? (
             <img
-              src="/src/assets/images/five_year_plan_art_1795857647959.jpg"
+              src="./src/assets/images/five_year_plan_art_1795857647959.jpg"
               alt="Soviet Five-Year Plan industrial constructivist artwork"
               referrerPolicy="no-referrer"
               onError={() => setPosterFailed(true)}

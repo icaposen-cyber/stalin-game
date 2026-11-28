@@ -31,7 +31,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
         {/* Atmospheric Kremlin Situation Room Backdrop */}
         {!bgFailed ? (
           <img
-            src="/src/assets/images/kremlin_war_room_1795857648049.jpg"
+            src="./src/assets/images/kremlin_war_room_1795857648049.jpg"
             alt="Kremlin Situation Room in Moscow"
             referrerPolicy="no-referrer"
             onError={() => setBgFailed(true)}

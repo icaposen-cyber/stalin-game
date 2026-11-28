@@ -54,7 +54,7 @@ export const NuclearConsoleModal: React.FC<NuclearConsoleModalProps> = ({
           <div className="md:col-span-5 relative bg-[#101114] h-36 md:h-auto md:min-h-[220px]">
             {!imgFailed ? (
               <img
-                src="/src/assets/images/nuclear_command_console_1795857649562.jpg"
+                src="./src/assets/images/nuclear_command_console_1795857649562.jpg"
                 alt="Soviet nuclear launch dual-key control panel"
                 referrerPolicy="no-referrer"
                 onError={() => setImgFailed(true)}
